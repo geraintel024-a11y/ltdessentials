@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ltdessentials",
+  "version": "${version}",
+  "name": "LT Essentials",
+  "description": "Server-side essentials commands and utilities for Fabric.",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["ru.lt.ltdessentials.LTEssentials"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "=26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
